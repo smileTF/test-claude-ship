@@ -12,8 +12,6 @@ import sqlite3
 
 API_KEY = "sk-demo-1234567890abcdef"  # 问题 4：硬编码密钥
 
-def get_api_key():
-    return API_KEY
 
 def average(numbers):
     # 问题 1：numbers 为空时会除零
